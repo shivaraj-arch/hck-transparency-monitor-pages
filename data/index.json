@@ -12599,6 +12599,78 @@
           "heard_pct": 59.1
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "court": "High Court of Karnataka at Bengaluru",
+      "scheduled": 179,
+      "heard": 119,
+      "heard_pct": 66.5,
+      "judges": 3,
+      "by_stage": [
+        {
+          "label": "UNKNOWN",
+          "scheduled": 137,
+          "heard": 90,
+          "heard_pct": 65.7
+        },
+        {
+          "label": "ORDERS",
+          "scheduled": 27,
+          "heard": 16,
+          "heard_pct": 59.3
+        },
+        {
+          "label": "ADMISSION",
+          "scheduled": 11,
+          "heard": 10,
+          "heard_pct": 90.9
+        },
+        {
+          "label": "PRELIMINARY HEARING",
+          "scheduled": 4,
+          "heard": 3,
+          "heard_pct": 75.0
+        }
+      ],
+      "by_case_type": [
+        {
+          "label": "WP",
+          "scheduled": 103,
+          "heard": 66,
+          "heard_pct": 64.1
+        },
+        {
+          "label": "CRL.P",
+          "scheduled": 51,
+          "heard": 33,
+          "heard_pct": 64.7
+        },
+        {
+          "label": "WA",
+          "scheduled": 7,
+          "heard": 5,
+          "heard_pct": 71.4
+        },
+        {
+          "label": "CRL.A",
+          "scheduled": 5,
+          "heard": 4,
+          "heard_pct": 80.0
+        },
+        {
+          "label": "CRL.RP",
+          "scheduled": 5,
+          "heard": 4,
+          "heard_pct": 80.0
+        },
+        {
+          "label": "COMAP",
+          "scheduled": 2,
+          "heard": 1,
+          "heard_pct": 50.0
+        }
+      ]
     }
   ]
 }

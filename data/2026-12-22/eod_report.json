@@ -1,0 +1,2274 @@
+{
+  "summary": {
+    "date": "2026-12-22",
+    "total_judges": 3,
+    "total_scheduled": 179,
+    "total_heard": 119,
+    "govt_scheduled": 59,
+    "govt_heard": 38,
+    "commoner_scheduled": 120,
+    "commoner_heard": 81,
+    "by_judge": [
+      {
+        "judge": "B M SHYAM PRASAD & G BASAVARAJA",
+        "hall": "9",
+        "scheduled": 25,
+        "heard": 16,
+        "heard_pct": 64.0,
+        "govt_heard_pct": 33.3,
+        "commoner_heard_pct": 68.2
+      },
+      {
+        "judge": "S SUNIL DUTT YADAV",
+        "hall": "10",
+        "scheduled": 89,
+        "heard": 59,
+        "heard_pct": 66.3,
+        "govt_heard_pct": 75.0,
+        "commoner_heard_pct": 65.9
+      },
+      {
+        "judge": "M.G.S. KAMAL",
+        "hall": "11",
+        "scheduled": 65,
+        "heard": 44,
+        "heard_pct": 67.7,
+        "govt_heard_pct": 65.4,
+        "commoner_heard_pct": 76.9
+      }
+    ],
+    "by_stage": [
+      {
+        "label": "UNKNOWN",
+        "scheduled": 137,
+        "heard": 90,
+        "heard_pct": 65.7
+      },
+      {
+        "label": "ORDERS",
+        "scheduled": 27,
+        "heard": 16,
+        "heard_pct": 59.3
+      },
+      {
+        "label": "ADMISSION",
+        "scheduled": 11,
+        "heard": 10,
+        "heard_pct": 90.9
+      },
+      {
+        "label": "PRELIMINARY HEARING",
+        "scheduled": 4,
+        "heard": 3,
+        "heard_pct": 75.0
+      }
+    ],
+    "by_case_type": [
+      {
+        "label": "WP",
+        "scheduled": 103,
+        "heard": 66,
+        "heard_pct": 64.1
+      },
+      {
+        "label": "CRL.P",
+        "scheduled": 51,
+        "heard": 33,
+        "heard_pct": 64.7
+      },
+      {
+        "label": "WA",
+        "scheduled": 7,
+        "heard": 5,
+        "heard_pct": 71.4
+      },
+      {
+        "label": "CRL.A",
+        "scheduled": 5,
+        "heard": 4,
+        "heard_pct": 80.0
+      },
+      {
+        "label": "CRL.RP",
+        "scheduled": 5,
+        "heard": 4,
+        "heard_pct": 80.0
+      },
+      {
+        "label": "COMAP",
+        "scheduled": 2,
+        "heard": 1,
+        "heard_pct": 50.0
+      },
+      {
+        "label": "CCC",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      },
+      {
+        "label": "CRP",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      },
+      {
+        "label": "MFA",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      },
+      {
+        "label": "MSA",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      },
+      {
+        "label": "RFA",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      },
+      {
+        "label": "RSA",
+        "scheduled": 1,
+        "heard": 1,
+        "heard_pct": 100.0
+      }
+    ],
+    "heard_pct": 66.5,
+    "govt_heard_pct": 64.4,
+    "commoner_heard_pct": 67.5,
+    "bias_gap_pct": -3.1
+  },
+  "narrative": "On December 22, 2026, the Karnataka High Court recorded an overall hearing rate of 66.5%, taking up 119 of the 179 scheduled cases across three reporting court halls. Clearance rates were remarkably uniform across all sitting benches. Justice M.G.S. Kamal in Court Hall 11 achieved the highest hearing rate at 67.7%, disposing of 44 of 65 scheduled matters. Justice S Sunil Dutt Yadav in Court Hall 10 managed the largest docket, hearing 59 of 89 cases (66.3%), while the division bench comprising Justices B M Shyam Prasad and G Basavaraja in Court Hall 9 heard 16 of 25 cases (64.0%).\n\nAcross procedural stages, matters listed for Admission saw the highest conversion rate, with 90.9% heard (10 of 11), while Preliminary Hearings achieved 75.0% (3 of 4) and Orders reached 59.3% (16 of 27). The docket remained heavily concentrated in Writ Petitions (WP) and Criminal Petitions (CRL.P), which represented 86% of all scheduled listings. Writ Petitions posted a 64.1% hearing rate (66 of 103 heard), while Criminal Petitions achieved 64.7% (33 of 51 heard). Less frequent case types, including Criminal Appeals (CRL.A) and Criminal Revision Petitions (CRL.RP), saw higher clearance at 80.0% each.\n\nCompared to historical data from December 18 (44.0% heard of 2,344 scheduled) and December 16 (32.5% heard of 2,940 scheduled), today's 66.5% clearance reflects a notable efficiency surge amidst a reduced docket volume. The conversion rate for Admission jumped significantly from 36.0% on December 18 to 90.9% today, and Orders rose from 47.9% to 59.3%. Similarly, both major case categories outperformed earlier benchmarks, with Writ Petitions improving from 46.6% on December 18 to 64.1%, and Criminal Petitions more than doubling from 30.7% to 64.7%.",
+  "narrative_format": "markdown",
+  "narrative_model": "gemini-flash-latest",
+  "judge_reports": [
+    {
+      "date": "2026-12-22",
+      "court_hall": "9",
+      "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+      "total_scheduled": 25,
+      "total_heard": 16,
+      "total_not_heard": 9,
+      "heard_pct": 64.0,
+      "govt_scheduled": 3,
+      "govt_heard": 1,
+      "govt_heard_pct": 33.3,
+      "commoner_scheduled": 22,
+      "commoner_heard": 15,
+      "commoner_heard_pct": 68.2,
+      "by_stage": {
+        "UNKNOWN": {
+          "scheduled": 12,
+          "heard": 8
+        },
+        "ORDERS": {
+          "scheduled": 13,
+          "heard": 8
+        }
+      },
+      "by_type": {
+        "CCC": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "WA": {
+          "scheduled": 7,
+          "heard": 5
+        },
+        "WP": {
+          "scheduled": 15,
+          "heard": 9
+        },
+        "COMAP": {
+          "scheduled": 2,
+          "heard": 1
+        }
+      },
+      "cases": [
+        {
+          "case_number": "CCC 1789/2026",
+          "case_type": "CCC",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "1",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2870/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "2",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39593/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "3",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39597/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "4",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39601/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "5",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39608/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "6",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39620/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "7",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39640/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "8",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39646/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "9",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39654/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "10",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39669/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "11",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39696/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "12",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "COMAP 644/2026",
+          "case_type": "COMAP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "13",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "COMAP 645/2026",
+          "case_type": "COMAP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "14",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2864/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "15",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2865/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "16",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2866/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "17",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2867/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "18",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2868/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "19",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WA 2869/2026",
+          "case_type": "WA",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "20",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39605/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "21",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39634/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "22",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39658/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "23",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39678/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "24",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        },
+        {
+          "case_number": "WP 39693/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "25",
+          "judge_name": "B M SHYAM PRASAD & G BASAVARAJA",
+          "court_hall": "9"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "court_hall": "10",
+      "judge_name": "S SUNIL DUTT YADAV",
+      "total_scheduled": 89,
+      "total_heard": 59,
+      "total_not_heard": 30,
+      "heard_pct": 66.3,
+      "govt_scheduled": 4,
+      "govt_heard": 3,
+      "govt_heard_pct": 75.0,
+      "commoner_scheduled": 85,
+      "commoner_heard": 56,
+      "commoner_heard_pct": 65.9,
+      "by_stage": {
+        "UNKNOWN": {
+          "scheduled": 83,
+          "heard": 56
+        },
+        "PRELIMINARY HEARING": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "ORDERS": {
+          "scheduled": 5,
+          "heard": 2
+        }
+      },
+      "by_type": {
+        "WP": {
+          "scheduled": 84,
+          "heard": 54
+        },
+        "CRP": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "MFA": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "MSA": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "RFA": {
+          "scheduled": 1,
+          "heard": 1
+        },
+        "RSA": {
+          "scheduled": 1,
+          "heard": 1
+        }
+      },
+      "cases": [
+        {
+          "case_number": "WP 39589/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "1",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39598/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "2",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39599/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "3",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39602/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "4",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39609/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "5",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39615/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "6",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39616/2026",
+          "case_type": "WP",
+          "subject_code": "SCST",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "7",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39617/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "8",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39623/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "9",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39626/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "10",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39630/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "11",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39665/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "12",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39666/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "13",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39667/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "14",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39673/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "15",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39681/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "16",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39684/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "17",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39685/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "18",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39689/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "19",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39694/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "20",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39695/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "21",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39705/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "22",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39710/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "23",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "CRP 1155/2026",
+          "case_type": "CRP",
+          "subject_code": "EX",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "24",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "MFA 9343/2026",
+          "case_type": "MFA",
+          "subject_code": "CPC",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "25",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "MSA 310/2026",
+          "case_type": "MSA",
+          "subject_code": "RO",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "26",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "RFA 2270/2026",
+          "case_type": "RFA",
+          "subject_code": "INJ",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "27",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "RSA 2095/2026",
+          "case_type": "RSA",
+          "subject_code": "SP",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "28",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39588/2026",
+          "case_type": "WP",
+          "subject_code": "APMC",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "29",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39596/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "30",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39604/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "31",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39606/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "32",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39607/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "33",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39610/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "34",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39611/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "35",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39613/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "36",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39614/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "37",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39618/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "38",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39619/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "39",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39621/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "40",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39627/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "41",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39628/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "42",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39631/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "43",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39635/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "44",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39636/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "45",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39637/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "46",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39638/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "47",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39639/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "48",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39641/2026",
+          "case_type": "WP",
+          "subject_code": "APMC",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "49",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39643/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "50",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39645/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "51",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39647/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "52",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39648/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "53",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39650/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "54",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39652/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "55",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39656/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "56",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39657/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "57",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39659/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "58",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39668/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "59",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39670/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "60",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39671/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "61",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39672/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "62",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39674/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "63",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39675/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "64",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39676/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "65",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39677/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "66",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39679/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "67",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39680/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "68",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39682/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "69",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39683/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "70",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39687/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "71",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39688/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "72",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39691/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "73",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39692/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "74",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39697/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "75",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39698/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "76",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39699/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "77",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39700/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "78",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39701/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "79",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39702/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "80",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39704/2026",
+          "case_type": "WP",
+          "subject_code": "LR",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "81",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39707/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "82",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39711/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "83",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 38963/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "PRELIMINARY HEARING",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "84",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 38883/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "85",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39625/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "86",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39644/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "87",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39686/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "88",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        },
+        {
+          "case_number": "WP 39690/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "89",
+          "judge_name": "S SUNIL DUTT YADAV",
+          "court_hall": "10"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "court_hall": "11",
+      "judge_name": "M.G.S. KAMAL",
+      "total_scheduled": 65,
+      "total_heard": 44,
+      "total_not_heard": 21,
+      "heard_pct": 67.7,
+      "govt_scheduled": 52,
+      "govt_heard": 34,
+      "govt_heard_pct": 65.4,
+      "commoner_scheduled": 13,
+      "commoner_heard": 10,
+      "commoner_heard_pct": 76.9,
+      "by_stage": {
+        "UNKNOWN": {
+          "scheduled": 42,
+          "heard": 26
+        },
+        "ORDERS": {
+          "scheduled": 9,
+          "heard": 6
+        },
+        "PRELIMINARY HEARING": {
+          "scheduled": 3,
+          "heard": 2
+        },
+        "ADMISSION": {
+          "scheduled": 11,
+          "heard": 10
+        }
+      },
+      "by_type": {
+        "CRL.A": {
+          "scheduled": 5,
+          "heard": 4
+        },
+        "CRL.P": {
+          "scheduled": 51,
+          "heard": 33
+        },
+        "CRL.RP": {
+          "scheduled": 5,
+          "heard": 4
+        },
+        "WP": {
+          "scheduled": 4,
+          "heard": 3
+        }
+      },
+      "cases": [
+        {
+          "case_number": "CRL.A 2105/2026",
+          "case_type": "CRL.A",
+          "subject_code": "C",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "1",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.A 2106/2026",
+          "case_type": "CRL.A",
+          "subject_code": "2)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "2",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.A 2109/2026",
+          "case_type": "CRL.A",
+          "subject_code": "C",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "3",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18765/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "4",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18767/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "5",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18773/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "6",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18774/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "7",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18780/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "8",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18784/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "9",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18785/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "10",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18788/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "11",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18793/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "12",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18799/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "13",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18801/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "14",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18807/2026",
+          "case_type": "CRL.P",
+          "subject_code": "2) 482(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "15",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18814/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "16",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18816/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "17",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18819/2026",
+          "case_type": "CRL.P",
+          "subject_code": "4) R/W 3           482(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "18",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18821/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "19",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18824/2026",
+          "case_type": "CRL.P",
+          "subject_code": "1) 238 OF           482(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "20",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18826/2026",
+          "case_type": "CRL.P",
+          "subject_code": "2) OF 528(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "21",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18827/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "22",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18829/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "23",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.RP 2152/2026",
+          "case_type": "CRL.RP",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "24",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.RP 2154/2026",
+          "case_type": "CRL.RP",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "25",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "WP 39612/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "26",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18748/2026",
+          "case_type": "CRL.P",
+          "subject_code": "4) OF BNS           482(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "27",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18750/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "28",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18762/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "29",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18763/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "30",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18768/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "31",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18779/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "32",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18782/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "33",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18792/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "34",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18795/2026",
+          "case_type": "CRL.P",
+          "subject_code": "A) 483(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "35",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18800/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "36",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18803/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "37",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18804/2026",
+          "case_type": "CRL.P",
+          "subject_code": "1) AND     483(BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "38",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18811/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "39",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18813/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "40",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18815/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "41",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18822/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "42",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18808/2026",
+          "case_type": "CRL.P",
+          "subject_code": "1) AND 190 482(BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "43",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18831/2026",
+          "case_type": "CRL.P",
+          "subject_code": "2) OF THE           528(BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "44",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.RP 2155/2026",
+          "case_type": "CRL.RP",
+          "subject_code": "1)(a)(b) OF           438(BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "45",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18753/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "46",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18758/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "47",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18764/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "48",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18790/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "49",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18796/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "50",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.RP 2153/2026",
+          "case_type": "CRL.RP",
+          "subject_code": "BNSS)",
+          "stage": "ORDERS",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "51",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "WP 39622/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "PRELIMINARY HEARING",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "52",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "WP 39624/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "PRELIMINARY HEARING",
+          "is_govt_case": false,
+          "was_heard": false,
+          "sl_no": "53",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "WP 39664/2026",
+          "case_type": "WP",
+          "subject_code": "",
+          "stage": "PRELIMINARY HEARING",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "54",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.A 2104/2026",
+          "case_type": "CRL.A",
+          "subject_code": "2)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "55",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.A 2110/2026",
+          "case_type": "CRL.A",
+          "subject_code": "C",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "56",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18752/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "57",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18770/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": false,
+          "sl_no": "58",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18776/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "59",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18787/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "60",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18789/2026",
+          "case_type": "CRL.P",
+          "subject_code": "2)     528(BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "61",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18791/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "62",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18802/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "63",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.P 18823/2026",
+          "case_type": "CRL.P",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": true,
+          "was_heard": true,
+          "sl_no": "64",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        },
+        {
+          "case_number": "CRL.RP 2156/2026",
+          "case_type": "CRL.RP",
+          "subject_code": "BNSS)",
+          "stage": "ADMISSION",
+          "is_govt_case": false,
+          "was_heard": true,
+          "sl_no": "65",
+          "judge_name": "M.G.S. KAMAL",
+          "court_hall": "11"
+        }
+      ]
+    }
+  ]
+}
