@@ -12671,6 +12671,78 @@
           "heard_pct": 50.0
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "court": "High Court of Karnataka at Bengaluru",
+      "scheduled": 344,
+      "heard": 178,
+      "heard_pct": 51.7,
+      "judges": 3,
+      "by_stage": [
+        {
+          "label": "ORDERS",
+          "scheduled": 225,
+          "heard": 105,
+          "heard_pct": 46.7
+        },
+        {
+          "label": "UNKNOWN",
+          "scheduled": 72,
+          "heard": 42,
+          "heard_pct": 58.3
+        },
+        {
+          "label": "ADMISSION",
+          "scheduled": 37,
+          "heard": 24,
+          "heard_pct": 64.9
+        },
+        {
+          "label": "PRELIMINARY HEARING",
+          "scheduled": 10,
+          "heard": 7,
+          "heard_pct": 70.0
+        }
+      ],
+      "by_case_type": [
+        {
+          "label": "WP",
+          "scheduled": 197,
+          "heard": 75,
+          "heard_pct": 38.1
+        },
+        {
+          "label": "CRL.P",
+          "scheduled": 92,
+          "heard": 61,
+          "heard_pct": 66.3
+        },
+        {
+          "label": "CRL.RP",
+          "scheduled": 21,
+          "heard": 15,
+          "heard_pct": 71.4
+        },
+        {
+          "label": "MFA",
+          "scheduled": 9,
+          "heard": 5,
+          "heard_pct": 55.6
+        },
+        {
+          "label": "WA",
+          "scheduled": 7,
+          "heard": 7,
+          "heard_pct": 100.0
+        },
+        {
+          "label": "CRL.A",
+          "scheduled": 5,
+          "heard": 5,
+          "heard_pct": 100.0
+        }
+      ]
     }
   ]
 }
